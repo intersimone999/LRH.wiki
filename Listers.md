@@ -1,4 +1,3 @@
-# Lister
 A lister enumerates elements, of any type. A lister can, for example, enumerate folders, files or XML nodes.
 
 ## Defining a lister
